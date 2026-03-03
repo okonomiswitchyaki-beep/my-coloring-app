@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>わくわくぬりえタブレット</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="top-menu">
+        <div id="current-status">
+            <div id="active-dot"></div>
+            <div id="color-name">01 しろ</div>
+        </div>
+        <div id="menu-buttons">
+            <button id="undo-btn" onclick="undo()">ひとつもどる</button>
+            <button id="save-btn" onclick="saveImage()">しゃしんをとる</button>
+            <button id="reset-btn" onclick="resetCanvas()">ぜんぶけす</button>
+        </div>
+    </header>
+
+    <div id="app-container">
+        <div id="canvas-wrapper">
+            <div id="canvas-container"></div>
+        </div>
+        <div id="right-panel">
+            <div id="palette"></div>
+            <hr>
+            <p style="font-weight:bold; text-align:center; margin:10px 0;">どのえにする？</p>
+            <div id="image-selector">
+                </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

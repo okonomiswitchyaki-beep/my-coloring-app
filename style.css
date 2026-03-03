@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    font-family: 'Hiragino Sans', 'Meiryo', sans-serif;
+    background-color: #f8f9fa;
+    overflow: hidden;
+    touch-action: none;
+}
+
+#top-menu {
+    height: 80px;
+    background-color: white;
+    border-bottom: 2px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    z-index: 100;
+}
+
+#current-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#active-dot {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #eee;
+    background-color: #FFFFFF;
+}
+
+#color-name {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+#menu-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+#undo-btn { background-color: #ff9f43; }
+#save-btn { background-color: #4cc9f0; }
+#reset-btn { background-color: #ff6b6b; }
+
+#app-container {
+    display: flex;
+    height: calc(100vh - 80px);
+}
+
+#canvas-wrapper {
+    flex: 1;
+    background-color: #eee;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#canvas-container {
+    width: 95%;
+    height: 95%;
+    background-color: white;
+    transition: transform 0.1s ease-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#coloring-svg {
+    width: 100%;
+    height: 100%;
+}
+
+#right-panel {
+    width: 220px;
+    background: white;
+    border-left: 2px solid #ddd;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+#palette {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.color-dot {
+    aspect-ratio: 1;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+hr {
+    width: 100%;
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+/* ★絵を選ぶボタンのデザイン */
+#image-selector {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.img-btn {
+    padding: 10px;
+    background: #f0f0f0;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    color: #333;
+    font-size: 0.8rem;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.img-btn.active {
+    background: #e3f2fd;
+    border-color: #4cc9f0;
+    font-weight: bold;
+}
